@@ -10,7 +10,7 @@ Cloudflare creates the D1 database and updates its ID in the new repository. The
 
 ## Local development
 
-Use Node.js 22 or newer, copy `.dev.vars.example` to `.dev.vars`, then fill it with a separate test secret. The local database and secret are not used in production.
+Use Node.js 22.12 or newer, copy `.dev.vars.example` to `.dev.vars`, then fill it with a separate test secret. The local database and secret are not used in production.
 
 ```sh
 npm ci
